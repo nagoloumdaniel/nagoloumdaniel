@@ -23,19 +23,20 @@ Je construis des applications web complètes, de l'interface à l'API et à la b
 
 ## Stack
 
-<div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=react,nextjs,ts,tailwind,nodejs,express,nestjs,postgres,mongodb,prisma,redis,git,github,githubactions,docker,vercel,flutter&perline=9&theme=dark">
-  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=react,nextjs,ts,tailwind,nodejs,express,nestjs,postgres,mongodb,prisma,redis,git,github,githubactions,docker,vercel,flutter&perline=9&theme=light">
-  <img src="https://skillicons.dev/icons?i=react,nextjs,ts,tailwind,nodejs,express,nestjs,postgres,mongodb,prisma,redis,git,github,githubactions,docker,vercel,flutter&perline=9" alt="React, Next.js, TypeScript, Tailwind CSS, Node.js, Express, NestJS, PostgreSQL, MongoDB, Prisma, Redis, Git, GitHub, GitHub Actions, Docker, Vercel, Flutter">
-</picture>
-
-</div>
+| | |
+|---|---|
+| **Frontend** | <img src="https://skillicons.dev/icons?i=react,nextjs,ts,tailwind,vite,redux,threejs&perline=10" alt="react, nextjs, ts, tailwind, vite, redux, threejs"><br/><img src="https://img.shields.io/badge/GSAP-0F1626?style=flat-square&logo=gsap&logoColor=white" alt="GSAP"> <img src="https://img.shields.io/badge/Motion-0F1626?style=flat-square&logo=framer&logoColor=white" alt="Motion"> <img src="https://img.shields.io/badge/i18next-0F1626?style=flat-square&logo=i18next&logoColor=white" alt="i18next"> |
+| **Mobile** | <img src="https://skillicons.dev/icons?i=flutter,dart&perline=10" alt="flutter, dart"><br/><img src="https://img.shields.io/badge/Expo-0F1626?style=flat-square&logo=expo&logoColor=white" alt="Expo"> <img src="https://img.shields.io/badge/React%20Native-0F1626?style=flat-square&logo=react&logoColor=white" alt="React Native"> <img src="https://img.shields.io/badge/NativeWind-0F1626?style=flat-square&logo=tailwindcss&logoColor=white" alt="NativeWind"> |
+| **Backend** | <img src="https://skillicons.dev/icons?i=nodejs,express,nestjs,python,fastapi&perline=10" alt="nodejs, express, nestjs, python, fastapi"><br/><img src="https://img.shields.io/badge/Fastify-0F1626?style=flat-square&logo=fastify&logoColor=white" alt="Fastify"> <img src="https://img.shields.io/badge/BullMQ-0F1626?style=flat-square" alt="BullMQ"> <img src="https://img.shields.io/badge/Socket.IO-0F1626?style=flat-square&logo=socketdotio&logoColor=white" alt="Socket.IO"> <img src="https://img.shields.io/badge/Zod-0F1626?style=flat-square&logo=zod&logoColor=white" alt="Zod"> <img src="https://img.shields.io/badge/Auth.js-0F1626?style=flat-square" alt="Auth.js"> |
+| **Données** | <img src="https://skillicons.dev/icons?i=postgres,mongodb,sqlite,redis,prisma,supabase&perline=10" alt="postgres, mongodb, sqlite, redis, prisma, supabase"><br/><img src="https://img.shields.io/badge/Drizzle-0F1626?style=flat-square&logo=drizzle&logoColor=white" alt="Drizzle"> <img src="https://img.shields.io/badge/Neon-0F1626?style=flat-square&logo=neon&logoColor=white" alt="Neon"> <img src="https://img.shields.io/badge/Meilisearch-0F1626?style=flat-square&logo=meilisearch&logoColor=white" alt="Meilisearch"> <img src="https://img.shields.io/badge/SQLAlchemy-0F1626?style=flat-square&logo=sqlalchemy&logoColor=white" alt="SQLAlchemy"> <img src="https://img.shields.io/badge/Cloudflare%20R2-0F1626?style=flat-square&logo=cloudflare&logoColor=white" alt="Cloudflare R2"> |
+| **Tests et qualité** | <img src="https://skillicons.dev/icons?i=vitest,jest&perline=10" alt="vitest, jest"><br/><img src="https://img.shields.io/badge/Playwright-0F1626?style=flat-square" alt="Playwright"> <img src="https://img.shields.io/badge/pytest-0F1626?style=flat-square&logo=pytest&logoColor=white" alt="pytest"> <img src="https://img.shields.io/badge/ESLint-0F1626?style=flat-square&logo=eslint&logoColor=white" alt="ESLint"> <img src="https://img.shields.io/badge/Prettier-0F1626?style=flat-square&logo=prettier&logoColor=white" alt="Prettier"> <img src="https://img.shields.io/badge/Biome-0F1626?style=flat-square&logo=biome&logoColor=white" alt="Biome"> |
+| **Outils et déploiement** | <img src="https://skillicons.dev/icons?i=git,github,githubactions,docker,vercel,cloudflare,pnpm,sentry,figma&perline=10" alt="git, github, githubactions, docker, vercel, cloudflare, pnpm, sentry, figma"><br/><img src="https://img.shields.io/badge/Turborepo-0F1626?style=flat-square&logo=turborepo&logoColor=white" alt="Turborepo"> |
+| **Services et paiement** | <img src="https://skillicons.dev/icons?i=firebase&perline=10" alt="firebase"><br/><img src="https://img.shields.io/badge/Stripe-0F1626?style=flat-square&logo=stripe&logoColor=white" alt="Stripe"> <img src="https://img.shields.io/badge/Resend-0F1626?style=flat-square&logo=resend&logoColor=white" alt="Resend"> <img src="https://img.shields.io/badge/Twilio-0F1626?style=flat-square" alt="Twilio"> <img src="https://img.shields.io/badge/Google%20OAuth-0F1626?style=flat-square&logo=google&logoColor=white" alt="Google OAuth"> |
+| **IA, vision et trading** | <img src="https://skillicons.dev/icons?i=opencv&perline=10" alt="opencv"><br/><img src="https://img.shields.io/badge/Anthropic%20API-0F1626?style=flat-square&logo=anthropic&logoColor=white" alt="Anthropic API"> <img src="https://img.shields.io/badge/DeepSeek-0F1626?style=flat-square&logo=deepseek&logoColor=white" alt="DeepSeek"> <img src="https://img.shields.io/badge/NumPy-0F1626?style=flat-square&logo=numpy&logoColor=white" alt="NumPy"> <img src="https://img.shields.io/badge/Tesseract-0F1626?style=flat-square" alt="Tesseract"> <img src="https://img.shields.io/badge/MetaTrader%205-0F1626?style=flat-square" alt="MetaTrader 5"> |
 
 ## Activité GitHub
 
-La série vient de l'API GitHub à chaque affichage. Le serpent est régénéré chaque nuit.
+La série et la grille de contributions se mettent à jour à chaque affichage, directement depuis GitHub.
 
 <div align="center">
 
@@ -47,11 +48,7 @@ La série vient de l'API GitHub à chaque affichage. Le serpent est régénéré
 
 <br/><br/>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/nagoloumdaniel/nagoloumdaniel/output/snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/nagoloumdaniel/nagoloumdaniel/output/snake.svg">
-  <img src="https://raw.githubusercontent.com/nagoloumdaniel/nagoloumdaniel/output/snake.svg" alt="Serpent qui parcourt la grille de contributions GitHub">
-</picture>
+<img src="https://ghchart.rshah.org/2F6FE0/nagoloumdaniel" alt="Grille des contributions GitHub des 12 derniers mois" width="720">
 
 </div>
 
