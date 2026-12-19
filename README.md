@@ -58,7 +58,7 @@ Classés du plus récent au plus ancien selon le dernier commit. Chaque projet e
 
 | Projet | Description | Statut | Liens |
 |---|---|---|---|
-| **Zolya** | Marketplace de seconde main au Cameroun, paiement Mobile Money par séquestre. | En développement | Dépôt privé |
+| **Zolya** | Marketplace de seconde main au Cameroun, paiement Mobile Money par séquestre. | En ligne | [Démo](https://getzolya.com) · Dépôt privé |
 | **Clairivo** | Boutique française de ressources numériques, paiement par carte et espace client. | En ligne | [Démo](https://www.clairivo.org) |
 | **CampaignMailer** | Campagnes d'e-mails envoyées depuis son propre compte Gmail, avec suivi d'envoi. | En ligne | [Démo](https://campaignmailer.nagoloum.dev) · [Code](https://github.com/nagoloumdaniel/Campaign-Mailer) |
 | **TradingAgent** | Plateforme de trading algorithmique : backtests, garde-fous de risque, compte de démonstration. | En ligne | [Démo](https://tradingagent.nagoloum.dev) · [Code](https://github.com/nagoloumdaniel/TradingAgent) |
